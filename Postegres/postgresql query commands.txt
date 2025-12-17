@@ -1,0 +1,18 @@
+Creating a user admin:
+
+create user admin with password 'Nag@21551';
+
+Already created a database named Insurance_Management in postegres so now providing it under the user admin;
+
+Alter database "Insurance_Management" owner to admin;
+
+If want to create a new one under the same owner then:
+Create  database Insurance_Management owner admin;
+
+Grant all privileges on database Insurance_Management to admin;// to give all the permission to the database;
+
+for rendering database it is \l
+for rendering user :\du 
+
+from cmd if we want to move inside the database to check it then 
+psql -U admin -d Insurance_Management;

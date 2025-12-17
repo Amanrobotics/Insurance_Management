@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: backendapplication
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Insurance_Management
+    username: admin
+    password: Nag@21551
+  jpa:
+    hibernate:
+      ddl-auto: update

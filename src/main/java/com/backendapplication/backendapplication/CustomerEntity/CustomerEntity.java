@@ -1,9 +1,16 @@
 package com.backendapplication.backendapplication.CustomerEntity;
 
+import java.util.List;
+
+import com.fasterxml.jackson.annotation.JsonManagedReference;
+
+import jakarta.persistence.CascadeType;
 import jakarta.persistence.Entity;
+import jakarta.persistence.FetchType;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
 
 @Entity
 public class CustomerEntity {
@@ -18,7 +25,20 @@ public class CustomerEntity {
     private String firstName;
     private String lastName;
     private String emailId;
+
+    @OneToMany(mappedBy = "customerEntity",cascade = {CascadeType.MERGE,CascadeType.PERSIST}
+        ,fetch = FetchType.LAZY)
+   @JsonManagedReference
+    private List<InsuranceEntity> insurance;
  
+    public List<InsuranceEntity> getInsurance() {
+        return insurance;
+    }
+
+    public void setInsurance(List<InsuranceEntity> insurance) {
+        this.insurance = insurance;
+    }
+
     public CustomerEntity(Long id,String firstName,String lastName,String emailId){
         this.id=id;
         this.firstName=firstName;

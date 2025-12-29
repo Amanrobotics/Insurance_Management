@@ -8,7 +8,7 @@ import org.springframework.stereotype.Repository;
 import com.backendapplication.backendapplication.CustomerEntity.CustomerEntity;
 
 @Repository
-public interface repository extends JpaRepository<CustomerEntity,Long>{
+public interface Customerrepository extends JpaRepository<CustomerEntity,Long>{
     
     @Query("select u  from CustomerEntity u where u.emailId=:email")
     CustomerEntity findByemailId(@Param("email") String email);

@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.backendapplication.backendapplication.CustomerEntity.CustomerEntity;
 import com.backendapplication.backendapplication.CustomerEntity.InsuranceEntity;
+import com.backendapplication.backendapplication.CustomerRequestDTO.CustomerRequestDTO;
 import com.backendapplication.backendapplication.Service.Customerservice;
 import com.backendapplication.backendapplication.repository.Customerrepository;
 
@@ -35,7 +36,7 @@ public class Cusomtercontroller {
         return wService.getOutput();
     }
     @PostMapping("/create-insurance")
-    public ResponseEntity<?> postMethodName(@RequestBody CustomerEntity entity) {
+    public ResponseEntity<?> postMethodName(@RequestBody CustomerRequestDTO entity) {
         //TODO: process POST request
         
         return wService.createNewInsurance(entity);
@@ -49,11 +50,11 @@ public class Cusomtercontroller {
         return wService.deleteCustomer(id);
     }
     @PutMapping("/updateCustomer/{id}")
-    public ResponseEntity<?> updatEntityfields(@PathVariable Long id, @RequestBody CustomerEntity entity) {
+    public ResponseEntity<?> updatEntityfields(@PathVariable Long id, @RequestBody CustomerRequestDTO entity) {
         return wService.updateCustomerDetail(id,entity);
     }
     @PatchMapping("/updateCustomer")
-    public ResponseEntity<?> updatesingleField(@PathVariable Long id, @RequestBody CustomerEntity entity) {
+    public ResponseEntity<?> updatesingleField(@PathVariable Long id, @RequestBody CustomerRequestDTO entity) {
         return wService.updateCustomerDetail(id,entity);
     }
      

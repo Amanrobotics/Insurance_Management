@@ -1,4 +1,4 @@
-package com.backendapplication.backendapplication.CustomerEntity;
+package com.backendapplication.backendapplication.Entites;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

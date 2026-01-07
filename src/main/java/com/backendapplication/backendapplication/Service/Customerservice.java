@@ -6,10 +6,10 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
-import com.backendapplication.backendapplication.CustomerEntity.CustomerEntity;
-import com.backendapplication.backendapplication.CustomerEntity.InsuranceEntity;
 import com.backendapplication.backendapplication.CustomerRequestDTO.CustomerRequestDTO;
 import com.backendapplication.backendapplication.CustomerResponseDTO.CustomerResponseDTO;
+import com.backendapplication.backendapplication.Entites.CustomerEntity;
+import com.backendapplication.backendapplication.Entites.InsuranceEntity;
 import com.backendapplication.backendapplication.InsuranceResponseDTO.InsuranceResponseDTO;
 import com.backendapplication.backendapplication.repository.InsuranceRepository;
 import com.backendapplication.backendapplication.repository.Customerrepository;

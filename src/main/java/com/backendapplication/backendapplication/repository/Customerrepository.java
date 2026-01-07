@@ -5,7 +5,7 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
-import com.backendapplication.backendapplication.CustomerEntity.CustomerEntity;
+import com.backendapplication.backendapplication.Entites.CustomerEntity;
 
 @Repository
 public interface Customerrepository extends JpaRepository<CustomerEntity,Long>{

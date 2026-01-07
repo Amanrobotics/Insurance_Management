@@ -6,9 +6,9 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.backendapplication.backendapplication.CustomerEntity.CustomerEntity;
-import com.backendapplication.backendapplication.CustomerEntity.InsuranceEntity;
 import com.backendapplication.backendapplication.CustomerRequestDTO.CustomerRequestDTO;
+import com.backendapplication.backendapplication.Entites.CustomerEntity;
+import com.backendapplication.backendapplication.Entites.InsuranceEntity;
 import com.backendapplication.backendapplication.Service.Customerservice;
 import com.backendapplication.backendapplication.repository.Customerrepository;
 

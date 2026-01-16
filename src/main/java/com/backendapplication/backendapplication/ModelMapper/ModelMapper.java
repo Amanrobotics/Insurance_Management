@@ -7,7 +7,7 @@ import com.backendapplication.backendapplication.InsuranceRequestDTO.InsuranceRe
 import com.backendapplication.backendapplication.InsuranceResponseDTO.InsuranceResponseDTO;
 public class ModelMapper {
 
-    @Mapper(componentModel = "spring")
+@Mapper(componentModel = "spring")
 public interface InsuranceMapper {
 
     // RequestDTO → Entity
@@ -17,5 +17,6 @@ public interface InsuranceMapper {
 
     // Entity → ResponseDTO
     InsuranceResponseDTO toResponseDTO(InsuranceEntity entity);
+    
 }
 }

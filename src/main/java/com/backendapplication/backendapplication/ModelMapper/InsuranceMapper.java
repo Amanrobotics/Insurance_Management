@@ -5,7 +5,7 @@ import org.mapstruct.Mapping;
 import com.backendapplication.backendapplication.Entites.InsuranceEntity;
 import com.backendapplication.backendapplication.InsuranceRequestDTO.InsuranceRequestDTO;
 import com.backendapplication.backendapplication.InsuranceResponseDTO.InsuranceResponseDTO;
-public class ModelMapper {
+//public class ModelMapper {
 
 @Mapper(componentModel = "spring")
 public interface InsuranceMapper {
@@ -19,4 +19,4 @@ public interface InsuranceMapper {
     InsuranceResponseDTO toResponseDTO(InsuranceEntity entity);
     
 }
-}
+//}

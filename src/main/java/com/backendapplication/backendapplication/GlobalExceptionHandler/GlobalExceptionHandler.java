@@ -52,7 +52,7 @@ public class GlobalExceptionHandler {
         ApiErrorResponse response = new ApiErrorResponse(
                 HttpStatus.INTERNAL_SERVER_ERROR.value(),
                 "INTERNAL_SERVER_ERROR",
-                "Something went wrong. Contact support.",
+                ex.getMessage(),
                 request.getRequestURI()
         );
 

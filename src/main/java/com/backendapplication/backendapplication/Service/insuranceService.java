@@ -8,7 +8,7 @@ import com.backendapplication.backendapplication.Entites.CustomerEntity;
 import com.backendapplication.backendapplication.Entites.InsuranceEntity;
 import com.backendapplication.backendapplication.InsuranceRequestDTO.InsuranceRequestDTO;
 import com.backendapplication.backendapplication.InsuranceResponseDTO.InsuranceResponseDTO;
-import com.backendapplication.backendapplication.ModelMapper.ModelMapper.InsuranceMapper;
+import com.backendapplication.backendapplication.ModelMapper.InsuranceMapper;
 import com.backendapplication.backendapplication.ResourceNotFoundException.ResourceNotFoundException;
 import com.backendapplication.backendapplication.repository.Customerrepository;
 import com.backendapplication.backendapplication.repository.InsuranceRepository;
@@ -138,7 +138,7 @@ public class insuranceService {
     insurance.setInsuranceType(dto.getInsuranceType());
     insurance.setCoverageAmt(dto.getCoverageAmt());
     insurance.setPremiumAmt(dto.getPremiumAmt());
-    insurance.setStarDate(dto.getStartDate());
+    insurance.setStartDate(dto.getStartDate());
     insurance.setEndDate(dto.getEndDate());
 
     return insuranceMapper.toResponseDTO(insuranceRepository.save(insurance));

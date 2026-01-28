@@ -7,11 +7,11 @@ import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.NotNull;
+
 
 @Entity
 @Table(
-    name = "customer",
+    name = "customer_entity",
     uniqueConstraints = {
         @UniqueConstraint(columnNames = "email_id")
     }
@@ -37,6 +37,13 @@ public class CustomerEntity {
     @Email(message = "Invalid email format")
     @Column(name = "email_id", nullable = false, unique = true)
     private String emailId;
+    @Column(nullable = false)
+    private String password;   
+
+    
+
+    @Column(nullable = false)
+    private String role;  
 
     @OneToMany(
         mappedBy = "customerEntity",
@@ -93,6 +100,21 @@ public class CustomerEntity {
 
     public void setInsurance(List<InsuranceEntity> insurance) {
         this.insurance = insurance;
+    }
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
     }
 
 }
